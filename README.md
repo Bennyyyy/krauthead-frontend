@@ -18,8 +18,8 @@ Jede Seite gibt es auf Englisch (Root) und Deutsch (`de/`); der Sprachumschalter
 
 - `images/` – Gameplay-Screenshots der Spiele (1280x640, Seitenverhältnis 2:1)
 - `fonts/` – Rubik 700/800 (SIL OFL 1.1), selbst gehostet
-- `images/logo.svg` – Logo „Der Verplante“ (Krautkopf mit Krautfrisur, Kraut-Grün), im Header und groß auf der Startseite
-- `favicon.svg` – reduzierte Fassung des Logos (vier Blätter, Schielaugen, offener Mund), lesbar bis 16 px
+- `images/logo.svg` – Logo „Der Verplante“ (Krautkopf mit Krautfrisur, Kraut-Grün), groß und leicht gedreht rechts im Hero der Startseite
+- `favicon.svg` – reduzierte Fassung des Logos (vier Blätter, Schielaugen, offener Mund), lesbar bis 16 px; auch im Header neben dem Namen
 - `style.css`, `CNAME`
 
 Quelle der Logos: NAS `projects/internal/gamestudio/logo/` (alle Varianten und Team-Krautköpfe als SVG, Entwurfsseite Runde 3).
