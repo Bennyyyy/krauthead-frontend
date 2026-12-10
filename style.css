@@ -63,7 +63,7 @@ section h2 { font-size: 1.8rem; margin: 0 0 24px; }
 
 .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
 .game { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 6px 0 var(--shadow); }
-.game img { aspect-ratio: 920 / 430; object-fit: cover; width: 100%; }
+.game img { aspect-ratio: 2 / 1; object-fit: cover; width: 100%; }
 .game-body { padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .game h3 { margin: 0; font-size: 1.35rem; }
 .game p { margin: 0; color: var(--ink-soft); }

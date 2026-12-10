@@ -6,12 +6,16 @@ Texte werden im career-Repo gepflegt (`career/60-website/krauthead/`); Hintergru
 
 ## Struktur
 
-- `index.html` – One-Pager Englisch: Hero, Spiele (Big Cheese, Hungry Chicks), Kontakt
-- `de/index.html` – derselbe One-Pager auf Deutsch
-- `impressum.html` – Impressum (deutsch, aus beiden Sprachen verlinkt)
-- `privacy.html`, `de/datenschutz.html` – Datenschutzerklärung der Website (EN/DE)
-- `big-cheese/privacy.html` – Datenschutzerklärung (Englisch) für Big Cheese: Lactose Survivor, im Spiel und auf Steam verlinkt
-- `images/` – Kartenbilder der Spiele (920x430)
+Jede Seite gibt es auf Englisch (Root) und Deutsch (`de/`); der Sprachumschalter oben verlinkt jeweils auf das Gegenstück. Links zeigen immer auf Dateien (`…/index.html`), damit die Seite auch lokal per Doppelklick funktioniert.
+
+| Englisch | Deutsch | Inhalt |
+|---|---|---|
+| `index.html` | `de/index.html` | One-Pager: Hero, Spiele (Big Cheese, Hungry Chicks), Kontakt (info@) |
+| `legal-notice.html` | `de/impressum.html` | Impressum (deutsche Fassung maßgeblich) |
+| `privacy.html` | `de/datenschutz.html` | Datenschutzerklärung der Website |
+| `big-cheese/privacy.html` | `de/big-cheese/datenschutz.html` | Datenschutzerklärung Big Cheese: Lactose Survivor (englische Fassung maßgeblich, im Spiel und auf Steam verlinkt, Kontakt support@) |
+
+- `images/` – Gameplay-Screenshots der Spiele (1280x640, Seitenverhältnis 2:1)
 - `fonts/` – Rubik 700/800 (SIL OFL 1.1), selbst gehostet
 - `style.css`, `favicon.svg`, `CNAME`
 
