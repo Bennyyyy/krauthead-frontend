@@ -14,6 +14,7 @@ Jede Seite gibt es auf Englisch (Root) und Deutsch (`de/`); der Sprachumschalter
 | `legal-notice.html` | `de/impressum.html` | Impressum (deutsche Fassung maßgeblich) |
 | `privacy.html` | `de/datenschutz.html` | Datenschutzerklärung der Website |
 | `big-cheese/privacy.html` | `de/big-cheese/datenschutz.html` | Datenschutzerklärung Big Cheese: Lactose Survivor (englische Fassung maßgeblich, im Spiel und auf Steam verlinkt, Kontakt support@) |
+| `hungry-chicks/privacy.html` | `de/hungry-chicks/datenschutz.html` | Datenschutzerklärung Hungry Chicks – Battle Farm (englische Fassung maßgeblich, auf Steam verlinkt). Firebase-Abschnitt vorsichtig formuliert, weil offen ist, ob der Steam-Build Firebase noch nutzt |
 
 - `images/` – Gameplay-Screenshots der Spiele (1280x640, Seitenverhältnis 2:1)
 - `fonts/` – Rubik 700/800 (SIL OFL 1.1), selbst gehostet
