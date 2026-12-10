@@ -2,7 +2,7 @@
 
 Website des Indie-Game-Labels Krauthead Entertainment unter https://krauthead.de. Statisches HTML/CSS ohne Build-Schritt, ohne JavaScript, ohne externe Abhängigkeiten (keine Cookies, kein Tracking). Aufbau angelehnt an die gamesKN-Website (`../../games-kn-website/`).
 
-Texte werden im career-Repo gepflegt (`career/60-website/krauthead/`); Hintergrund zum Label: `company-knowlage/60-ventures/krauthead.md`.
+Texte werden im career-Repo gepflegt (`career/60-website/krauthead.md`); Hintergrund zum Label: `company-knowlage/60-ventures/krauthead.md`.
 
 ## Struktur
 
