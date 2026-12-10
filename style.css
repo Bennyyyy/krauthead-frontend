@@ -1,0 +1,94 @@
+/* Krauthead Entertainment – statisch, ohne JavaScript, ohne externe Abhängigkeiten. */
+@font-face { font-family: "Rubik"; src: url("fonts/rubik-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Rubik"; src: url("fonts/rubik-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+
+:root {
+  --bg: #12170f;
+  --bg-alt: #1a2216;
+  --card: #222c1c;
+  --ink: #f3f6ee;
+  --ink-soft: #c2ccb6;
+  --line: #34442a;
+  --accent: #8fd14f;     /* Kraut-Grün */
+  --accent-2: #ffc94a;   /* Käse-Gelb */
+  --btn-ink: #14190f;
+  --shadow: #070a05;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f6f8f0;
+    --bg-alt: #ecf1e1;
+    --card: #ffffff;
+    --ink: #1b2416;
+    --ink-soft: #4a5840;
+    --line: #cfdac0;
+    --accent: #3f7d1c;
+    --accent-2: #f2b31b;
+    --btn-ink: #1b2416;
+    --shadow: #b9c6a8;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+a { color: var(--accent); }
+img { max-width: 100%; display: block; }
+h1, h2, h3, .brand { font-family: "Rubik", system-ui, sans-serif; font-weight: 800; line-height: 1.15; }
+
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+.narrow { max-width: 760px; }
+
+.site-header { border-bottom: 1px solid var(--line); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: 1.15rem; }
+.brand img { width: 34px; height: 34px; }
+.brand span { color: var(--accent); }
+.lang { font-size: .95rem; }
+.lang a, .lang strong { padding: 4px 6px; }
+.lang strong { color: var(--ink); }
+
+.hero { padding: 72px 0 56px; }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 0 0 16px; }
+.hero h1 span { color: var(--accent); }
+.hero p { font-size: 1.2rem; color: var(--ink-soft); max-width: 640px; margin: 0; }
+
+section { padding: 40px 0; }
+section h2 { font-size: 1.8rem; margin: 0 0 24px; }
+
+.games { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.game { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 6px 0 var(--shadow); }
+.game img { aspect-ratio: 920 / 430; object-fit: cover; width: 100%; }
+.game-body { padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.game h3 { margin: 0; font-size: 1.35rem; }
+.game p { margin: 0; color: var(--ink-soft); }
+.meta { font-size: .9rem; color: var(--ink-soft); }
+.badge { display: inline-block; font-size: .8rem; font-weight: 700; padding: 2px 10px; border-radius: 99px; background: var(--accent-2); color: var(--btn-ink); }
+.links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding-top: 8px; }
+
+.btn { display: inline-block; font-family: "Rubik", system-ui, sans-serif; font-weight: 700; text-decoration: none; background: var(--accent); color: var(--btn-ink); padding: 8px 18px; border-radius: 10px; box-shadow: 0 4px 0 var(--shadow); }
+.btn:hover { transform: translateY(1px); box-shadow: 0 3px 0 var(--shadow); }
+@media (prefers-reduced-motion: reduce) { .btn:hover { transform: none; } }
+
+.contact { background: var(--bg-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.contact dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 20px; margin: 0; }
+.contact dt { font-weight: 700; }
+.contact dd { margin: 0; overflow-wrap: anywhere; }
+
+.page { padding: 48px 0 64px; }
+.page h1 { font-size: 2rem; }
+.page h2 { font-size: 1.25rem; margin-top: 2em; }
+
+.site-footer { padding: 28px 0 40px; font-size: .92rem; color: var(--ink-soft); }
+.footer-inner { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+
+@media (max-width: 520px) {
+  .contact dl { grid-template-columns: 1fr; gap: 0; }
+  .contact dd { margin-bottom: 10px; }
+}
